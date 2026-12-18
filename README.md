@@ -18,7 +18,7 @@ A scissor lift mechanism extended beyond simple vertical travel. In addition to 
 
 ## Repository Status
 
-Design files and documentation are being added progressively.
+Documentation, images and demonstration media for this project are being added progressively.
 
 ## Author
 
